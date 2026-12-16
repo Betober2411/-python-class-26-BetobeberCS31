@@ -1,0 +1,9 @@
+name,race,class,level,xp,max_hp,strength,wisdom,dexterity,charisma,constitution,wins,losses,battles,damage_dealt,damage_taken,healing_done,history
+Aria Stormblade,Dwarf,Cleric,2,9,51,9,8,11,5,18,3,0,3,138,89,29,2026-12-16|WIN|Fenwick Quickfoot|9|KO;2026-12-16|WIN|Hexa the Wise|4|KO;2026-12-16|WIN|Elowen|5|KO
+Brakka Ironfist,Human,Cleric,1,4,29,10,15,13,14,7,0,4,4,96,156,50,2026-12-16|LOSS|Dorian Vale|9|KO;2026-12-16|LOSS|Cinder|7|KO;2026-12-16|LOSS|Grunt|2|KO;2026-12-16|LOSS|Fenwick Quickfoot|5|KO
+Cinder,Human,Warrior,2,7,49,11,16,16,8,10,2,1,3,136,108,18,2026-12-16|WIN|Fenwick Quickfoot|11|KO;2026-12-16|WIN|Brakka Ironfist|7|KO;2026-12-16|LOSS|Fenwick Quickfoot|5|KO
+Dorian Vale,Human,Wizard,2,7,37,12,10,12,5,5,2,1,3,147,117,56,2026-12-16|WIN|Brakka Ironfist|9|KO;2026-12-16|WIN|Fenwick Quickfoot|5|KO;2026-12-16|LOSS|Grunt|12|KO
+Elowen,Elf,Wizard,2,7,53,13,12,7,15,16,2,1,3,101,89,11,2026-12-16|LOSS|Aria Stormblade|5|KO;2026-12-16|WIN|Fenwick Quickfoot|5|KO;2026-12-16|WIN|Hexa the Wise|3|foe fled
+Fenwick Quickfoot,Human,Warrior,3,10,46,10,15,13,6,10,2,4,6,226,238,55,2026-12-16|LOSS|Aria Stormblade|9|KO;2026-12-16|LOSS|Dorian Vale|5|KO;2026-12-16|LOSS|Cinder|11|KO;2026-12-16|WIN|Cinder|5|KO;2026-12-16|WIN|Brakka Ironfist|5|KO;2026-12-16|LOSS|Elowen|5|KO
+Grunt,Human,Cleric,2,9,48,9,6,11,15,7,3,0,3,120,99,34,2026-12-16|WIN|Hexa the Wise|6|KO;2026-12-16|WIN|Brakka Ironfist|2|KO;2026-12-16|WIN|Dorian Vale|12|KO
+Hexa the Wise,Dwarf,Cleric,1,3,34,5,8,11,15,9,0,3,3,34,102,8,2026-12-16|LOSS|Aria Stormblade|4|KO;2026-12-16|LOSS|Grunt|6|KO;2026-12-16|LOSS|Elowen|3|fled
