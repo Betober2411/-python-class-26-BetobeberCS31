@@ -34,8 +34,8 @@ How the program is organised (built and tested one piece at a time):
 import csv
 import os
 import random
-import re
-import shutil
+import re       # (regular expressions): validating character names If it fails, the player sees the "Names must be 2-20 characters..." message and is asked again.
+import shutil   #backing up a damaged CSV
 import time
 from datetime import date
 
